@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Basic Plan",
+    "price": 25,
+    "id": 1,
+    "currency": "USD",
+    "duration": "per month",
+    "description": "Perfect for beginners who want access to essential gym equipment.",
+    "features": [
+      "Access to gym floor and equipment",
+      "Locker facility",
+      "1 free fitness consultation",
+      "Open gym hours only",
+      "Access to showers",
+      "Free water station"
+    ]
+  },
+  {
+    "name": "Standard Plan",
+    "price": 50,
+    "id": 2,
+    "currency": "USD",
+    "duration": "per month",
+    "description": "Ideal for regular gym-goers who want group classes and extra benefits.",
+    "features": [
+      "Everything in Basic Plan",
+      "Unlimited group fitness classes",
+      "Free Wi-Fi",
+      "Discounts on merchandise",
+      "1 personal training session per month",
+      "Access to yoga and Zumba classes",
+      "Monthly body composition analysis",
+      "Guest pass (1 per month)"
+    ]
+  },
+  {
+    "name": "Premium Plan",
+    "price": 80,
+    "id": 3,
+    "currency": "USD",
+    "duration": "per month",
+    "description": "Best for those seeking a complete fitness experience with personal guidance.",
+    "features": [
+      "Everything in Standard Plan",
+      "Unlimited personal training sessions",
+      "Nutrition consultation",
+      "Sauna and spa access",
+      "Priority customer support",
+      "Special workshops (HIIT, CrossFit, Strength Training)",
+      "Towel service",
+      "VIP lounge access",
+      "Free parking"
+    ]
+  }
+]
